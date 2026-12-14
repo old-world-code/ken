@@ -13,3 +13,7 @@ pdp7/.git:
 	git -C "$$stage" checkout --quiet --detach $(PDP7_COMMIT); \
 	mv -nT "$$stage" pdp7; \
 	test -d pdp7/.git
+
+
+.PHONY: db
+db: ; @cat -- README.md
